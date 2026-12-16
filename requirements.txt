@@ -1,0 +1,5 @@
+# Pinned below 2.0 because mcp 2.0.0 (July 2026) renamed FastMCP to MCPServer and moved its import path. This project uses the FastMCP API.
+
+mcp>=1.0.0,<2.0.0
+ultralytics
+Pillow
